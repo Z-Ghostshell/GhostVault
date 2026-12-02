@@ -1,3 +1,5 @@
+> **Deprecated.** This repository is no longer maintained. Ghost Vault has been absorbed into [Ghost Agent Stack](https://github.com/Z-Ghostshell/ghost-agent-stack), together with Ghost. New work belongs there. The vault service is [`go-projects/ghostvault`](https://github.com/Z-Ghostshell/ghost-agent-stack/tree/main/go-projects/ghostvault).
+
 <table align="center">
   <tr>
     <td align="right" valign="middle" style="padding-right:1.5em">
@@ -33,4 +35,4 @@
 
 **Without Docker:** copy `.env`, set `DATABASE_URL`, `go run ./cmd/gvsvd`. **MCP / IDE setup:** [docs/integration/Claude-mcp.md](docs/integration/Claude-mcp.md).
 
-**Product and threat-model depth:** [docs/OVERVIEW.md](docs/OVERVIEW.md) · [openapi/openapi.yaml](openapi/openapi.yaml). **Related (GitS / Ghost):** [../gis/docs/design.md](../gis/docs/design.md).
+**Product and threat-model depth:** [docs/OVERVIEW.md](docs/OVERVIEW.md) · [openapi/openapi.yaml](openapi/openapi.yaml). **Current home:** [Ghost Agent Stack](https://github.com/Z-Ghostshell/ghost-agent-stack) (`go-projects/ghostvault`).
